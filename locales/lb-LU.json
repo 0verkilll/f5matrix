@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Codewuertgréisst-Iwwereneestëmmung",
+      "code_word_size_mismatch_detail": "Codewuertgréisst-Iwwereneestëmmung: %d erwaart, %d kritt",
+      "empty_code_word": "eidelt Codewuert",
+      "invalid_k_parameter": "ongëltege k-Parameter: muss 1-8 sinn",
+      "message_bits_exceed_k": "Message-Bits iwwerschreiden de Maximum vu k-Bit",
+      "message_bits_exceed_k_detail": "Message-Bits iwwerschreiden de Maximum vu k-Bit: %d iwwerschreit de Maximum vu %d fir k=%d"
+    }
+  }
+}

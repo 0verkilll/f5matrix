@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "代码字长度不匹配",
+      "code_word_size_mismatch_detail": "代码字长不匹配：预期为 %d，实际为 %d",
+      "empty_code_word": "空代码字",
+      "invalid_k_parameter": "k 参数无效：必须为 1-8。",
+      "message_bits_exceed_k": "消息比特数超过 k 位最大值",
+      "message_bits_exceed_k_detail": "消息位数超过 k 位最大值：%d 超过 k=%d 时的最大值 %d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड वर्ड आकार जुळत नाही",
+      "code_word_size_mismatch_detail": "कोड वर्ड आकार जुळत नाही: %d अपेक्षित, %d मिळाले",
+      "empty_code_word": "रिकामा कोड वर्ड",
+      "invalid_k_parameter": "अवैध k पॅरामीटर: १-८ असणे आवश्यक आहे.",
+      "message_bits_exceed_k": "मेसेज बिट्स कमाल k-बिट ओलांडतात",
+      "message_bits_exceed_k_detail": "मेसेज बिट्स कमाल k-बिटपेक्षा जास्त आहेत: k=%d साठी %d कमाल %d पेक्षा जास्त आहे"
+    }
+  }
+}

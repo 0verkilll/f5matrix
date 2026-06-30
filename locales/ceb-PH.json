@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "dili pagtugma sa gidak-on sa code word",
+      "code_word_size_mismatch_detail": "dili pagtugma sa gidak-on sa code word: gilauman %d, nakuha %d",
+      "empty_code_word": "walay sulod nga code word",
+      "invalid_k_parameter": "dili balido nga k parameter: kinahanglan nga 1-8",
+      "message_bits_exceed_k": "Ang mga message bits milapas sa k-bit maximum",
+      "message_bits_exceed_k_detail": "Ang mga message bits milapas sa k-bit maximum: %d milapas sa maximum %d para sa k=%d"
+    }
+  }
+}

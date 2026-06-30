@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "കോഡ് പദ വലുപ്പ പൊരുത്തക്കേട്",
+      "code_word_size_mismatch_detail": "കോഡ് പദ വലുപ്പ പൊരുത്തക്കേട്: പ്രതീക്ഷിച്ചത് %d, ലഭിച്ചത് %d",
+      "empty_code_word": "ശൂന്യമായ കോഡ് വാക്ക്",
+      "invalid_k_parameter": "അസാധുവായ k പാരാമീറ്റർ: 1-8 ആയിരിക്കണം",
+      "message_bits_exceed_k": "സന്ദേശ ബിറ്റുകൾ പരമാവധി k-ബിറ്റിനെ കവിയുന്നു",
+      "message_bits_exceed_k_detail": "സന്ദേശ ബിറ്റുകൾ പരമാവധി k-ബിറ്റ് കവിയുന്നു: k=%d ന് %d പരമാവധി %d കവിയുന്നു"
+    }
+  }
+}

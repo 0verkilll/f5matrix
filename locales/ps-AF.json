@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "د کوډ کلمې اندازه بې مطابقت",
+      "code_word_size_mismatch_detail": "د کوډ کلمې اندازه بې مطابقت: تمه وه %d، %d ترلاسه شو",
+      "empty_code_word": "تش کوډ کلمه",
+      "invalid_k_parameter": "ناباوره k پیرامیټر: باید ۱-۸ وي",
+      "message_bits_exceed_k": "د پیغام بټونه د k-bit اعظمي حد څخه ډیر دي",
+      "message_bits_exceed_k_detail": "د پیغام ټوټې د k-bit اعظمي حد څخه زیاتې دي: %d د k=%d لپاره د %d اعظمي حد څخه زیاتې دي"
+    }
+  }
+}

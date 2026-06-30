@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "کوڈ ورڈ سائز میں مماثلت نہیں ہے۔",
+      "code_word_size_mismatch_detail": "کوڈ ورڈ سائز میں مماثلت نہیں: متوقع %d، ملا %d",
+      "empty_code_word": "خالی کوڈ لفظ",
+      "invalid_k_parameter": "غلط k پیرامیٹر: 1-8 ہونا چاہیے۔",
+      "message_bits_exceed_k": "میسج بٹس k-bit زیادہ سے زیادہ ہیں۔",
+      "message_bits_exceed_k_detail": "میسج بٹس k-bit زیادہ سے زیادہ: %d زیادہ سے زیادہ %d سے زیادہ k=%d کے لیے"
+    }
+  }
+}

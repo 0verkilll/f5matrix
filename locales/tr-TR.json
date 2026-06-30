@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kod kelimesi boyutu uyuşmazlığı",
+      "code_word_size_mismatch_detail": "Kod kelimesi boyutu uyuşmazlığı: %d bekleniyordu, %d alındı.",
+      "empty_code_word": "boş kod kelimesi",
+      "invalid_k_parameter": "Geçersiz k parametresi: 1-8 arasında olmalıdır.",
+      "message_bits_exceed_k": "mesaj bitleri k-bit maksimum sınırını aşıyor.",
+      "message_bits_exceed_k_detail": "Mesaj bitleri k-bit maksimumunu aşıyor: %d, k=%d için maksimum %d\u0026#39;yi aşıyor"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "koodisõna suuruse mittevastavus",
+      "code_word_size_mismatch_detail": "Koodisõna suuruse mittevastavus: oodati %d, saadi %d",
+      "empty_code_word": "tühi koodisõna",
+      "invalid_k_parameter": "sobimatu k-parameeter: peab olema 1–8",
+      "message_bits_exceed_k": "sõnumibitid ületavad k-bitise maksimumi",
+      "message_bits_exceed_k_detail": "sõnumi bitid ületavad k-bitist maksimumi: %d ületab maksimumi %d, kui k=%d"
+    }
+  }
+}

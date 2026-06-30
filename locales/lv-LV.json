@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "koda vārda lieluma neatbilstība",
+      "code_word_size_mismatch_detail": "koda vārda lieluma neatbilstība: paredzēts %d, iegūts %d",
+      "empty_code_word": "tukšs koda vārds",
+      "invalid_k_parameter": "nederīgs k parametrs: jābūt no 1 līdz 8",
+      "message_bits_exceed_k": "ziņojuma biti pārsniedz k-bitu maksimālo vērtību",
+      "message_bits_exceed_k_detail": "ziņojuma biti pārsniedz k bitu maksimumu: %d pārsniedz maksimumu %d, ja k=%d"
+    }
+  }
+}

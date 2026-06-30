@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kódszó méretbeli eltérés",
+      "code_word_size_mismatch_detail": "kódszó méretbeli eltérés: várható %d, kapott %d",
+      "empty_code_word": "üres kódszó",
+      "invalid_k_parameter": "érvénytelen k paraméter: 1-8 közötti értéknek kell lennie",
+      "message_bits_exceed_k": "az üzenet bitszáma meghaladja a k bites maximumot",
+      "message_bits_exceed_k_detail": "Az üzenet bitszáma meghaladja a k bites maximumot: %d meghaladja a maximumot %d, ha k=%d"
+    }
+  }
+}

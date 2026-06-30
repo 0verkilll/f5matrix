@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "කේත වචන ප්‍රමාණය නොගැලපීම",
+      "code_word_size_mismatch_detail": "කේත වචන ප්‍රමාණය නොගැලපීම: අපේක්ෂා කළේ %d, ලැබුණේ %d",
+      "empty_code_word": "හිස් කේත වචනය",
+      "invalid_k_parameter": "අවලංගු k පරාමිතිය: 1-8 විය යුතුය",
+      "message_bits_exceed_k": "පණිවිඩ බිටු උපරිම k-bit ඉක්මවයි",
+      "message_bits_exceed_k_detail": "පණිවිඩ බිටු උපරිම k-bit ඉක්මවයි: k=%d සඳහා %d උපරිම %d ඉක්මවයි"
+    }
+  }
+}

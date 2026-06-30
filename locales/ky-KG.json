@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "код сөзүнүн өлчөмүнүн дал келбестиги",
+      "code_word_size_mismatch_detail": "код сөзүнүн өлчөмү дал келбестиги: күтүлгөн %d, алынды %d",
+      "empty_code_word": "бош код сөзү",
+      "invalid_k_parameter": "k параметри жараксыз: 1-8 болушу керек",
+      "message_bits_exceed_k": "билдирүү биттери k-бит максимумунан ашып кетти",
+      "message_bits_exceed_k_detail": "билдирүү биттери k-бит максимумунан ашып кетти: %d k=%d үчүн %d максимумунан ашып кетти"
+    }
+  }
+}

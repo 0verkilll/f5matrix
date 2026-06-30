@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "କୋଡ୍ ଶବ୍ଦ ଆକାର ମେଳ ଖାଉନାହିଁ",
+      "code_word_size_mismatch_detail": "କୋଡ୍ ଶବ୍ଦ ଆକାର ମେଳ ଖାଉନାହିଁ: %d ଆଶା କରାଯାଇଥିଲା, %d ପାଇଲା",
+      "empty_code_word": "ଖାଲି କୋଡ୍ ୱାର୍ଡ",
+      "invalid_k_parameter": "ଅବୈଧ k ପାରାମିଟର: 1-8 ହେବା ଆବଶ୍ୟକ",
+      "message_bits_exceed_k": "ବାର୍ତ୍ତା ବିଟ୍ ସର୍ବାଧିକ k-ବିଟ୍ ଅତିକ୍ରମ କରିଛି",
+      "message_bits_exceed_k_detail": "ସନ୍ଦେଶ ବିଟ୍ ସର୍ବାଧିକ k-ବିଟ୍ ଅତିକ୍ରମ କରିଛି: k=%d ପାଇଁ %d ସର୍ବାଧିକ %d ଅତିକ୍ରମ କରିଛି"
+    }
+  }
+}

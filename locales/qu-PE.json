@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "codigo simi sayay mana tupachiy",
+      "code_word_size_mismatch_detail": "codigo simi sayay mana tupachiy: %d suyasqa, %d chaskisqa",
+      "empty_code_word": "ch’usaq codigo simi",
+      "invalid_k_parameter": "mana allin k parámetro: 1-8 kanan tiyan",
+      "message_bits_exceed_k": "willakuy bits k-bit máximo nisqamanta aswan hatun",
+      "message_bits_exceed_k_detail": "willakuy bits k-bit aswan hatun: %d aswan hatun %d k=%d kaqpaq"
+    }
+  }
+}

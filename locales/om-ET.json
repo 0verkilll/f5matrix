@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "guddina jecha koodii wal hin simne",
+      "code_word_size_mismatch_detail": "guddina jecha koodii wal hin simne: %d eegame, %d argate",
+      "empty_code_word": "jecha koodii duwwaa",
+      "invalid_k_parameter": "paarameetira k sirrii hin taane: 1-8 ta\u0026#39;uu qaba",
+      "message_bits_exceed_k": "bitoonni ergaa ol\u0026#39;aanaa k-bit caalu",
+      "message_bits_exceed_k_detail": "bittiiwwan ergaa ol\u0026#39;aanaa k-bit caalu: %d k=%d tiif %d ol\u0026#39;aanaa caala"
+    }
+  }
+}

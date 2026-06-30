@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "코드워드 크기 불일치",
+      "code_word_size_mismatch_detail": "코드워드 크기 불일치: 예상값 %d, 실제값 %d",
+      "empty_code_word": "빈 코드 단어",
+      "invalid_k_parameter": "잘못된 k 매개변수: 1~8이어야 합니다.",
+      "message_bits_exceed_k": "메시지 비트가 k비트 최대값을 초과했습니다.",
+      "message_bits_exceed_k_detail": "메시지 비트가 k비트 최대값을 초과했습니다: %d가 k=%d일 때 최대값 %d를 초과했습니다."
+    }
+  }
+}

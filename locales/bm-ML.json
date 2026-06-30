@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kode daɲɛ hakɛ bɛnbaliya",
+      "code_word_size_mismatch_detail": "kode daɲɛ hakɛ bɛnbaliya: %d makɔnɔnen, %d sɔrɔla",
+      "empty_code_word": "kode daɲɛ lankolon",
+      "invalid_k_parameter": "k paramɛtiri tiɲɛnen: ka kan ka kɛ 1-8 ye",
+      "message_bits_exceed_k": "cikan bitikiw tɛmɛna k-bit maksimali kan",
+      "message_bits_exceed_k_detail": "cikan bitikiw tɛmɛna k-bit hakɛ kan : %d tɛmɛna %d hakɛ kan k=%d kama"
+    }
+  }
+}

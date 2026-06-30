@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "אי התאמה בגודל מילת הקוד",
+      "code_word_size_mismatch_detail": "אי התאמה בגודל מילת הקוד: ציפו ל-%d, התקבלו %d",
+      "empty_code_word": "מילת קוד ריקה",
+      "invalid_k_parameter": "פרמטר k לא חוקי: חייב להיות 1-8",
+      "message_bits_exceed_k": "ביטים של הודעה חורגים ממספר המקסימלי של k-ביטים",
+      "message_bits_exceed_k_detail": "ביטים של הודעה חורגים מ-k סיביות מקסימלי: %d חורגים מ-%d המקסימלי עבור k=%d"
+    }
+  }
+}

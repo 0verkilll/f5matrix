@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ਕੋਡ ਵਰਡ ਆਕਾਰ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ",
+      "code_word_size_mismatch_detail": "ਕੋਡ ਵਰਡ ਆਕਾਰ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ: %d ਦੀ ਉਮੀਦ ਸੀ, %d ਪ੍ਰਾਪਤ ਹੋਇਆ",
+      "empty_code_word": "ਖਾਲੀ ਕੋਡ ਸ਼ਬਦ",
+      "invalid_k_parameter": "ਅਵੈਧ k ਪੈਰਾਮੀਟਰ: 1-8 ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
+      "message_bits_exceed_k": "ਸੁਨੇਹਾ ਬਿੱਟ k-ਬਿੱਟ ਅਧਿਕਤਮ ਤੋਂ ਵੱਧ ਹਨ",
+      "message_bits_exceed_k_detail": "ਸੁਨੇਹਾ ਬਿੱਟ k-ਬਿੱਟ ਅਧਿਕਤਮ ਤੋਂ ਵੱਧ ਹੈ: k=%d ਲਈ %d ਅਧਿਕਤਮ %d ਤੋਂ ਵੱਧ ਹੈ"
+    }
+  }
+}

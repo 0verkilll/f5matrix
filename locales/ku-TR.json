@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "nelihevhatina mezinahiya peyva kodê",
+      "code_word_size_mismatch_detail": "nelihevhatina mezinahiya peyva kodê: tê hêvîkirin %d, hat dîtin %d",
+      "empty_code_word": "peyva kodê vala",
+      "invalid_k_parameter": "parametreya k ya nederbasdar: divê 1-8 be",
+      "message_bits_exceed_k": "bitên peyamê ji herî zêde k-bitî derbas dibin",
+      "message_bits_exceed_k_detail": "bitên peyamê ji herî zêde ji k-bitî derbas dibin: %d ji herî zêde ji %d ji bo k=%d derbas dibe"
+    }
+  }
+}

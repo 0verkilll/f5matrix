@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Größenkonflikt der Codewörter",
+      "code_word_size_mismatch_detail": "Fehlerhafte Codewortlänge: Erwartet wurde %d, erhalten wurde %d",
+      "empty_code_word": "leeres Codewort",
+      "invalid_k_parameter": "Ungültiger k-Parameter: Muss zwischen 1 und 8 liegen.",
+      "message_bits_exceed_k": "Die Anzahl der Nachrichtenbits überschreitet das k-Bit-Maximum",
+      "message_bits_exceed_k_detail": "Die Anzahl der Nachrichtenbits überschreitet das k-Bit-Maximum: %d überschreitet das Maximum %d für k=%d"
+    }
+  }
+}

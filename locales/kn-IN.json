@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ಕೋಡ್ ಪದದ ಗಾತ್ರ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ",
+      "code_word_size_mismatch_detail": "ಕೋಡ್ ಪದ ಗಾತ್ರ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ: ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ %d, ಸಿಕ್ಕಿತು %d",
+      "empty_code_word": "ಖಾಲಿ ಕೋಡ್ ಪದ",
+      "invalid_k_parameter": "ಅಮಾನ್ಯ k ಪ್ಯಾರಾಮೀಟರ್: 1-8 ಆಗಿರಬೇಕು",
+      "message_bits_exceed_k": "ಸಂದೇಶ ಬಿಟ್‌ಗಳು ಗರಿಷ್ಠ k-ಬಿಟ್ ಅನ್ನು ಮೀರುತ್ತವೆ",
+      "message_bits_exceed_k_detail": "ಸಂದೇಶ ಬಿಟ್‌ಗಳು k-ಬಿಟ್ ಗರಿಷ್ಠವನ್ನು ಮೀರುತ್ತವೆ: k=%d ಗೆ %d ಗರಿಷ್ಠ %d ಅನ್ನು ಮೀರುತ್ತದೆ"
+    }
+  }
+}

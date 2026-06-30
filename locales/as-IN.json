@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ক\u0026#39;ড শব্দৰ আকাৰৰ মিল নাই",
+      "code_word_size_mismatch_detail": "ক\u0026#39;ড শব্দৰ আকাৰৰ মিল নাই: আশা কৰা হৈছে %d, %d পাইছো",
+      "empty_code_word": "খালী ক\u0026#39;ড শব্দ",
+      "invalid_k_parameter": "অবৈধ k প্ৰাচল: 1-8 হব লাগিব",
+      "message_bits_exceed_k": "বাৰ্তা বিটসমূহে k-বিট সৰ্বাধিক অতিক্ৰম কৰে",
+      "message_bits_exceed_k_detail": "বাৰ্তা বিটসমূহে k-বিট সৰ্বাধিক অতিক্ৰম কৰে: %d এ k=%d ৰ বাবে সৰ্বাধিক %d অতিক্ৰম কৰে"
+    }
+  }
+}

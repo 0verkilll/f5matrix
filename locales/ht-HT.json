@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "gwosè mo kòd ki pa matche",
+      "code_word_size_mismatch_detail": "gwosè mo kòd la pa koresponn: espere %d, jwenn %d",
+      "empty_code_word": "mo kòd vid",
+      "invalid_k_parameter": "paramèt k ki pa valab: li dwe ant 1 ak 8",
+      "message_bits_exceed_k": "bit mesaj yo depase maksimòm k-bit la",
+      "message_bits_exceed_k_detail": "Bit mesaj yo depase maksimòm k-bit la: %d depase maksimòm %d pou k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "αναντιστοιχία μεγέθους κωδικής λέξης",
+      "code_word_size_mismatch_detail": "αναντιστοιχία μεγέθους κωδικής λέξης: αναμενόμενο %d, επιτεύχθηκε %d",
+      "empty_code_word": "κενή κωδική λέξη",
+      "invalid_k_parameter": "μη έγκυρη παράμετρος k: πρέπει να είναι 1-8",
+      "message_bits_exceed_k": "Τα bits μηνύματος υπερβαίνουν το μέγιστο των k-bit",
+      "message_bits_exceed_k_detail": "Τα bit μηνύματος υπερβαίνουν το μέγιστο των k-bit: %d υπερβαίνει το μέγιστο %d για k=%d"
+    }
+  }
+}

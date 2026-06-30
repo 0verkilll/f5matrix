@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kūlike ʻole ka nui o ka huaʻōlelo code",
+      "code_word_size_mismatch_detail": "ʻAʻole kūlike ka nui o ka huaʻōlelo code: i manaʻo ʻia %d, loaʻa %d",
+      "empty_code_word": "huaʻōlelo code hakahaka",
+      "invalid_k_parameter": "palena k kūpono ʻole: pono e 1-8",
+      "message_bits_exceed_k": "ʻoi aku nā ʻāpana leka ma mua o ka palena kiʻekiʻe o k-bit",
+      "message_bits_exceed_k_detail": "ʻoi aku nā ʻāpana leka ma mua o ka palena kiʻekiʻe o k-bit: ʻoi aku ka %d ma mua o ka palena kiʻekiʻe %d no k=%d"
+    }
+  }
+}

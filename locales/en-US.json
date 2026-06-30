@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "empty_code_word": "empty code word",
+      "invalid_k_parameter": "invalid k parameter: must be 1-8",
+      "code_word_size_mismatch": "code word size mismatch",
+      "code_word_size_mismatch_detail": "code word size mismatch: expected %d, got %d",
+      "message_bits_exceed_k": "message bits exceed k-bit maximum",
+      "message_bits_exceed_k_detail": "message bits exceed k-bit maximum: %d exceeds maximum %d for k=%d"
+    }
+  }
+}

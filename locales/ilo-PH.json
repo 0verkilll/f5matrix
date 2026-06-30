@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "di panagtunos ti kadakkel ti sao ti kodigo",
+      "code_word_size_mismatch_detail": "di panagtunos ti kadakkel ti balikas ti kodigo: manamnama a %d, naala ti %d",
+      "empty_code_word": "empty nga sao ti kodigo",
+      "invalid_k_parameter": "saan nga umiso a parametro ti k: masapul a 1-8",
+      "message_bits_exceed_k": "dagiti bit ti mensahe ket lumablabas iti k-bit a kangatuan",
+      "message_bits_exceed_k_detail": "dagiti bit ti mensahe ket lumablabas ti k-bit a kangatuan: ti %d ket lumablabas ti kangatuan a %d para iti k=%d"
+    }
+  }
+}

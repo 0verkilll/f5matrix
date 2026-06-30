@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "không khớp kích thước từ mã",
+      "code_word_size_mismatch_detail": "Lỗi không khớp kích thước từ mã: dự kiến %d, nhận được %d",
+      "empty_code_word": "từ mã trống",
+      "invalid_k_parameter": "Tham số k không hợp lệ: phải nằm trong khoảng 1-8",
+      "message_bits_exceed_k": "Số bit thông báo vượt quá mức tối đa k bit",
+      "message_bits_exceed_k_detail": "Số bit thông báo vượt quá mức tối đa k bit: %d vượt quá mức tối đa %d đối với k=%d"
+    }
+  }
+}

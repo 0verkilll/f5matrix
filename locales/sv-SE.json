@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Storleksavvikelse i koderdet",
+      "code_word_size_mismatch_detail": "Storleksmatchningsfel för koder: förväntade %d, fick %d",
+      "empty_code_word": "tomt kodord",
+      "invalid_k_parameter": "ogiltig k-parameter: måste vara 1–8",
+      "message_bits_exceed_k": "meddelandebitar överstiger maximalt antal k-bitar",
+      "message_bits_exceed_k_detail": "meddelandebitar överstiger k-bitars maximum: %d överstiger maximum %d för k=%d"
+    }
+  }
+}

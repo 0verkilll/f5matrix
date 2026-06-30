@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "عدم تطابق اندازه کلمه کد",
+      "code_word_size_mismatch_detail": "عدم تطابق اندازه کلمه کد: %d مورد انتظار، %d دریافت شد",
+      "empty_code_word": "کلمه کد خالی",
+      "invalid_k_parameter": "پارامتر k نامعتبر است: باید بین ۱ تا ۸ باشد",
+      "message_bits_exceed_k": "بیت‌های پیام از حداکثر k بیت تجاوز می‌کنند",
+      "message_bits_exceed_k_detail": "بیت‌های پیام از حداکثر k بیت تجاوز می‌کنند: %d از حداکثر %d برای k=%d بیشتر می‌شود."
+    }
+  }
+}

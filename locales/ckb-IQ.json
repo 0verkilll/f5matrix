@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ناتەبایی قەبارەی وشەی کۆد",
+      "code_word_size_mismatch_detail": "نەگونجانی قەبارەی وشەی کۆد: چاوەڕوانکراو %d، %d وەرگرتووە",
+      "empty_code_word": "وشەی کۆدی بەتاڵ",
+      "invalid_k_parameter": "پارامێتری k نادروست: دەبێت 1-8 بێت",
+      "message_bits_exceed_k": "بیتەکانی پەیام لە زۆرترین k-bit تێدەپەڕن",
+      "message_bits_exceed_k_detail": "بیتەکانی پەیام لە زۆرترین k-bit تێدەپەڕن: %d زۆرترین %d زیاترە بۆ k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड शब्द आकार बेजोडपण",
+      "code_word_size_mismatch_detail": "कोड शब्द आकार बेजोडपण: %d अपेक्षीत, %d मेळ्ळा",
+      "empty_code_word": "रिकामे कोड शब्द",
+      "invalid_k_parameter": "अवैध k मापदंड: 1-8 आसूंक जाय",
+      "message_bits_exceed_k": "संदेश बिट चडांत चड k-बिट परस चड आसतात",
+      "message_bits_exceed_k_detail": "संदेश बिट k-बिट चडांत चड वयर वतात: %d k=%d खातीर चडांत चड %d परस चड"
+    }
+  }
+}

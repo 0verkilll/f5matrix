@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "code thumal size inmil lo",
+      "code_word_size_mismatch_detail": "code word size inmil lo: %d beisei, %d hmuh",
+      "empty_code_word": "code thumal hrui hring",
+      "invalid_k_parameter": "k parameter dik lo: 1-8 a ni tur a ni",
+      "message_bits_exceed_k": "message bits chuan k-bit maximum a pel",
+      "message_bits_exceed_k_detail": "message bits chuan k-bit maximum a pel: %d chuan k=%d tan %d a pel"
+    }
+  }
+}

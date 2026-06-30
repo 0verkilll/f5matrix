@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "કોડ વર્ડ કદ મેળ ખાતું નથી",
+      "code_word_size_mismatch_detail": "કોડ શબ્દનું કદ મેળ ખાતું નથી: %d અપેક્ષિત, %d મળ્યું",
+      "empty_code_word": "ખાલી કોડ વર્ડ",
+      "invalid_k_parameter": "અમાન્ય k પરિમાણ: 1-8 હોવું આવશ્યક છે",
+      "message_bits_exceed_k": "સંદેશ બિટ્સ મહત્તમ k-બિટ કરતાં વધી જાય છે",
+      "message_bits_exceed_k_detail": "સંદેશ બિટ્સ મહત્તમ k-બિટ કરતાં વધી જાય છે: k=%d માટે %d મહત્તમ %d કરતાં વધી જાય છે"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "neusklađenost veličine kodne riječi",
+      "code_word_size_mismatch_detail": "Neusklađenost veličine kodne riječi: očekivano %d, dobiveno %d",
+      "empty_code_word": "prazna kodna riječ",
+      "invalid_k_parameter": "nevažeći k parametar: mora biti 1-8",
+      "message_bits_exceed_k": "bitovi poruke premašuju maksimum od k-bita",
+      "message_bits_exceed_k_detail": "bitovi poruke premašuju k-bitni maksimum: %d premašuje maksimum %d za k=%d"
+    }
+  }
+}

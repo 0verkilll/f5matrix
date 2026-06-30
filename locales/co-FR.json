@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "discrepanza di dimensione di a parola di codice",
+      "code_word_size_mismatch_detail": "Disparità di dimensione di a parola di codice: previstu %d, ottenutu %d",
+      "empty_code_word": "parolla di codice viota",
+      "invalid_k_parameter": "Parametru k invalidu: deve esse 1-8",
+      "message_bits_exceed_k": "I bit di u missaghju superanu u massimu di k-bit",
+      "message_bits_exceed_k_detail": "I bit di u missaghju superanu u massimu di k-bit: %d supera u massimu %d per k=%d"
+    }
+  }
+}

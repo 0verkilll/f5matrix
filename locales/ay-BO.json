@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "codigo aru tama jan walt’ayaña",
+      "code_word_size_mismatch_detail": "codigo aru tama jan walt’awi: suyt’ata %d, %d katuqaña",
+      "empty_code_word": "ch’usa codigo aru",
+      "invalid_k_parameter": "jan wali k parámetro: ukax 1-8 ukhamawa",
+      "message_bits_exceed_k": "yatiyawi bits ukax k-bit máximo ukat sipanx juk’ampiwa",
+      "message_bits_exceed_k_detail": "yatiyaw bits ukax k-bit máximo ukat sipanx juk’ampiwa: %d ukax jilpacha %d ukat sipanx k=%d ukataki"
+    }
+  }
+}

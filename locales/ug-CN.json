@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "كود سۆزىنىڭ چوڭلۇقى ماس كەلمەيدۇ",
+      "code_word_size_mismatch_detail": "كود سۆزىنىڭ چوڭلۇقى ماس كەلمەيدۇ: %d مۆلچەرلەنگەن، %d ئېلىندى",
+      "empty_code_word": "بوش كود سۆزى",
+      "invalid_k_parameter": "k پارامېتىرى خاتا: 1-8 بولۇشى كېرەك",
+      "message_bits_exceed_k": "ئۇچۇر بىتلىرى k-bit ئەڭ چوڭ چەكتىن ئېشىپ كەتتى",
+      "message_bits_exceed_k_detail": "ئۇچۇر بىتلىرى k-bit ئەڭ چوڭ چەكتىن ئېشىپ كەتتى: k=%d ئۈچۈن %d ئەڭ چوڭ %d دىن ئېشىپ كەتتى"
+    }
+  }
+}

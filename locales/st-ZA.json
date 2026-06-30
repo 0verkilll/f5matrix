@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ho se tshwane ha boholo ba lentswe la khoutu",
+      "code_word_size_mismatch_detail": "Khoutu ea lentsoe ha e lumellane ka boholo: ho lebelletsoe %d, ho fumanoe %d",
+      "empty_code_word": "lentsoe la khoutu le se nang letho",
+      "invalid_k_parameter": "paramethara ea k e sa sebetseng: e tlameha ho ba 1-8",
+      "message_bits_exceed_k": "di-bit tsa molaetsa di feta boholo ba k-bit",
+      "message_bits_exceed_k_detail": "di-bit tsa molaetsa di feta boholo ba k-bit: %d e feta boholo ba %d bakeng sa k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Rashin daidaito tsakanin girman kalmar lambar",
+      "code_word_size_mismatch_detail": "Rashin daidaiton girman kalmar lambar: ana tsammanin %d, an samu %d",
+      "empty_code_word": "kalmar lambar da babu komai a ciki",
+      "invalid_k_parameter": "Sigar k mara inganci: dole ne ta kasance 1-8",
+      "message_bits_exceed_k": "Saƙonnin da aka aika sun wuce matsakaicin bit ɗin k-bit",
+      "message_bits_exceed_k_detail": "Saƙonnin da aka aika sun wuce matsakaicin k-bit: %d ya wuce matsakaicin %d don k=%d"
+    }
+  }
+}

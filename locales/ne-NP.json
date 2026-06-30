@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड वर्ड साइज बेमेल",
+      "code_word_size_mismatch_detail": "कोड शब्द आकार बेमेल: %d अपेक्षित, %d प्राप्त भयो",
+      "empty_code_word": "खाली कोड शब्द",
+      "invalid_k_parameter": "अमान्य k प्यारामिटर: १-८ हुनुपर्छ।",
+      "message_bits_exceed_k": "सन्देश बिटहरूले k-बिट अधिकतम भन्दा बढी गर्छन्",
+      "message_bits_exceed_k_detail": "सन्देश बिटहरू k-बिट अधिकतम भन्दा बढी छन्: k=%d को लागि %d ले अधिकतम %d भन्दा बढी छ"
+    }
+  }
+}

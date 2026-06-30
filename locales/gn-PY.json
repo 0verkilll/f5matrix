@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ñe’ẽ código tuichakue ndojoavýiva",
+      "code_word_size_mismatch_detail": "ñe’ẽ kódigo tuichakue ndojoavýi: oñeha’arõ %d, ohupyty %d",
+      "empty_code_word": "ñe’ẽ código vacío",
+      "invalid_k_parameter": "parámetro k ndojeporúiva: haꞌevaꞌerã 1-8",
+      "message_bits_exceed_k": "marandu bits ohasa k-bit máximo",
+      "message_bits_exceed_k_detail": "marandu bits ohasa k-bit máximo: %d ohasa máximo %d k=%d-pe g̃uarã"
+    }
+  }
+}

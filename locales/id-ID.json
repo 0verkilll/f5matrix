@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ketidaksesuaian ukuran kata sandi",
+      "code_word_size_mismatch_detail": "Ketidaksesuaian ukuran kata kode: diharapkan %d, diterima %d",
+      "empty_code_word": "kata sandi kosong",
+      "invalid_k_parameter": "Parameter k tidak valid: harus berupa 1-8",
+      "message_bits_exceed_k": "Bit pesan melebihi maksimum k-bit",
+      "message_bits_exceed_k_detail": "Bit pesan melebihi maksimum k-bit: %d melebihi maksimum %d untuk k=%d"
+    }
+  }
+}

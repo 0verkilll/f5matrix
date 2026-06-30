@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ꯀꯣꯗ ꯋꯥꯔꯗ ꯁꯥꯏꯖ ꯃꯤꯁꯃꯦꯠ꯫",
+      "code_word_size_mismatch_detail": "ꯀꯣꯗ ꯋꯥꯔꯗ ꯁꯥꯏꯖ ꯃꯤꯁꯃꯦꯠ: %d ꯍꯥꯌꯅꯥ ꯊꯥꯖꯕꯥ, %d ꯐꯪꯂꯦ꯫",
+      "empty_code_word": "ꯏꯝꯄꯣꯔꯠ ꯀꯣꯗ ꯋꯥꯍꯩ꯫",
+      "invalid_k_parameter": "ꯑꯁꯣꯌꯕꯥ k ꯄꯦꯔꯥꯃꯤꯇꯔ: 1-8 ꯑꯣꯏꯒꯗꯕꯅꯤ꯫",
+      "message_bits_exceed_k": "ꯃꯦꯁꯦꯖ ꯕꯤꯠꯁꯤꯡꯅꯥ k-ꯕꯤꯠ ꯃꯦꯛꯁꯤꯃꯝ ꯍꯦꯜꯂꯤ꯫",
+      "message_bits_exceed_k_detail": "ꯃꯦꯁꯦꯖ ꯕꯤꯠꯁꯤꯡꯅꯥ k-ꯕꯤꯠ ꯃꯦꯛꯁꯤꯃꯝ ꯍꯦꯜꯂꯤ: %dꯅꯥ k=%dꯒꯤꯗꯃꯛ ꯃꯦꯛꯁꯤꯃꯝ %d ꯍꯦꯜꯂꯤ꯫"
+    }
+  }
+}

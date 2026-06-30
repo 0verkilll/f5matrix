@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "код сүзе зурлыгы туры килми",
+      "code_word_size_mismatch_detail": "код сүзе зурлыгы туры килми: көтелгән %d, алынган %d",
+      "empty_code_word": "буш код сүзе",
+      "invalid_k_parameter": "k параметры дөрес түгел: 1-8 булырга тиеш",
+      "message_bits_exceed_k": "хәбәр битлары k-бит максимумыннан артып китә",
+      "message_bits_exceed_k_detail": "хәбәр битлары k-бит максимумыннан артып китә: %d k=%d өчен %d максимумыннан артып китә"
+    }
+  }
+}

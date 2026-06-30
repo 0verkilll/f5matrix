@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड शब्द आकार बेमेल",
+      "code_word_size_mismatch_detail": "कोड शब्द आकार बेमेल: अपेक्षित %d, %d भेटल",
+      "empty_code_word": "खाली कोड शब्द",
+      "invalid_k_parameter": "अमान्य k पैरामीटर: 1-8 होबाक चाही",
+      "message_bits_exceed_k": "संदेश बिट के-बिट अधिकतम स बेसी अछि",
+      "message_bits_exceed_k_detail": "संदेश बिट k-बिट अधिकतम स बेसी अछि: %d k=%d क लेल अधिकतम %d स बेसी अछि"
+    }
+  }
+}

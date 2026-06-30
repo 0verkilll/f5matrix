@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "obutakwatagana mu sayizi y’ekigambo kya koodi",
+      "code_word_size_mismatch_detail": "code word size obutakwatagana: kisuubirwa %d, kifunye %d",
+      "empty_code_word": "ekigambo kya koodi ekyerere",
+      "invalid_k_parameter": "invalid k parameter: erina okuba 1-8",
+      "message_bits_exceed_k": "ebitundu by\u0026#39;obubaka bisukka k-bit maximum",
+      "message_bits_exceed_k_detail": "ebitundu by\u0026#39;obubaka bisukka k-bit maximum: %d esukka %d esinga obunene ku k=%d"
+    }
+  }
+}

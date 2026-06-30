@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "te kore e ōrite te rahi o te kupu waehere",
+      "code_word_size_mismatch_detail": "kāore i te ōrite te rahi o te kupu waehere: i tumanakohia %d, i whiwhi %d",
+      "empty_code_word": "kupu waehere kau",
+      "invalid_k_parameter": "tawhā k kore mana: me 1-8",
+      "message_bits_exceed_k": "neke atu i te mōrahi k-bit ngā moka karere",
+      "message_bits_exceed_k_detail": "e hipa ana ngā moka karere i te mōrahi k-moka: e hipa ana te %d i te mōrahi %d mō k=%d"
+    }
+  }
+}

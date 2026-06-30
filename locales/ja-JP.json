@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "コードワードサイズの不一致",
+      "code_word_size_mismatch_detail": "コードワードのサイズが一致しません: %d を期待しましたが、%d でした",
+      "empty_code_word": "空のコードワード",
+      "invalid_k_parameter": "無効な k パラメータ: 1 ～ 8 である必要があります",
+      "message_bits_exceed_k": "メッセージビットがkビットの最大値を超える",
+      "message_bits_exceed_k_detail": "メッセージ ビットが k ビットの最大値を超えています: %d が k=%d の最大値 %d を超えています"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "mospërputhje e madhësisë së fjalës së kodit",
+      "code_word_size_mismatch_detail": "mospërputhje e madhësisë së fjalës së kodit: pritej %d, u mor %d",
+      "empty_code_word": "fjalë kodi bosh",
+      "invalid_k_parameter": "parametri k i pavlefshëm: duhet të jetë 1-8",
+      "message_bits_exceed_k": "bitët e mesazhit tejkalojnë maksimumin prej k bitësh",
+      "message_bits_exceed_k_detail": "bitët e mesazhit tejkalojnë maksimumin prej k bitësh: %d tejkalon maksimumin %d për k=%d"
+    }
+  }
+}

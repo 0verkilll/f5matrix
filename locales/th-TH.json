@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ขนาดของรหัสคำไม่ตรงกัน",
+      "code_word_size_mismatch_detail": "ขนาดคำรหัสไม่ตรงกัน: คาดหวัง %d ได้รับ %d",
+      "empty_code_word": "คำรหัสว่างเปล่า",
+      "invalid_k_parameter": "พารามิเตอร์ k ไม่ถูกต้อง: ต้องเป็น 1-8",
+      "message_bits_exceed_k": "จำนวนบิตของข้อความเกินค่าสูงสุด k บิต",
+      "message_bits_exceed_k_detail": "จำนวนบิตของข้อความเกินค่าสูงสุด k บิต: %d เกินค่าสูงสุด %d สำหรับ k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "koodu asɛmfua kɛse a ɛne ne ho nhyia",
+      "code_word_size_mismatch_detail": "koodu asɛmfua kɛse nhyia: wɔhwɛ kwan sɛ %d, nyaa %d",
+      "empty_code_word": "code asɛmfua a hwee nni mu",
+      "invalid_k_parameter": "k parameter a enni mu: ɛsɛ sɛ ɛyɛ 1-8",
+      "message_bits_exceed_k": "nkrasɛm bits boro k-bit dodow a ɛsen biara",
+      "message_bits_exceed_k_detail": "nkrasɛm bits boro k-bit dodow a ɛsen biara: %d boro nea ɛboro so %d ma k=%d"
+    }
+  }
+}

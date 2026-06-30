@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ukuran tembung kode ora cocog",
+      "code_word_size_mismatch_detail": "ukuran tembung kode ora cocog: diarepake %d, entuk %d",
+      "empty_code_word": "tembung kode kosong",
+      "invalid_k_parameter": "parameter k ora valid: kudu 1-8",
+      "message_bits_exceed_k": "Bit pesen ngluwihi maksimum k-bit",
+      "message_bits_exceed_k_detail": "Bit pesen ngluwihi maksimum k-bit: %d ngluwihi maksimum %d kanggo k=%d"
+    }
+  }
+}

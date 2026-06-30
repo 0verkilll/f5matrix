@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "le fetaui o le tele o upu fa\u0026#39;akomepiuta",
+      "code_word_size_mismatch_detail": "lē fetaui le tele o upu fa\u0026#39;akomepiuta: fa\u0026#39;amoemoeina %d, maua %d",
+      "empty_code_word": "upu fa\u0026#39;ailoga gaogao",
+      "invalid_k_parameter": "le aoga le parakalafa k: e tatau ona 1-8",
+      "message_bits_exceed_k": "e sili atu nai lo le maualuga o le k-bit le vaega o fe\u0026#39;au",
+      "message_bits_exceed_k_detail": "e sili atu le maualuga o le k-bit nai lo le %d nai lo le %d mo le k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "anghydweddiad maint geiriau cod",
+      "code_word_size_mismatch_detail": "anghydweddiad maint gair cod: disgwyliwyd %d, cafwyd %d",
+      "empty_code_word": "gair cod gwag",
+      "invalid_k_parameter": "paramedr k annilys: rhaid iddo fod yn 1-8",
+      "message_bits_exceed_k": "mae bitiau neges yn fwy na\u0026#39;r uchafswm o k bitiau",
+      "message_bits_exceed_k_detail": "bitiau neges yn fwy na\u0026#39;r uchafswm o k-bit: mae %d yn fwy na\u0026#39;r uchafswm o %d ar gyfer k=%d"
+    }
+  }
+}

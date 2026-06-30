@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kokokana te na bonene ya liloba",
+      "code_word_size_mismatch_detail": "bokeseni ya bonene ya liloba ya code: ezelamaki %d, ezwaki %d",
+      "empty_code_word": "liloba ya code ya pamba",
+      "invalid_k_parameter": "paramètre k ya mabe: esengeli kozala 1-8",
+      "message_bits_exceed_k": "bits ya message eleki maximum ya k-bit",
+      "message_bits_exceed_k_detail": "bits ya message eleki maximum ya k-bit: %d eleki maximum %d pona k=%d"
+    }
+  }
+}

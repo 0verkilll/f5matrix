@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "tsy fitoviana amin\u0026#39;ny haben\u0026#39;ny teny kaody",
+      "code_word_size_mismatch_detail": "tsy fitoviana amin\u0026#39;ny haben\u0026#39;ny teny kaody: expected %d, got %d",
+      "empty_code_word": "teny kaody foana",
+      "invalid_k_parameter": "tsy mety ny paramètre k: tsy maintsy 1-8",
+      "message_bits_exceed_k": "Mihoatra ny fetra ambony indrindra k-bit ny bits-n\u0026#39;ny hafatra",
+      "message_bits_exceed_k_detail": "Mihoatra ny ambony indrindra k-bit ny bits-n\u0026#39;ny hafatra: %d mihoatra ny ambony indrindra %d ho an\u0026#39;ny k=%d"
+    }
+  }
+}

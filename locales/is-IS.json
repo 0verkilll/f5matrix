@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Ósamræmi í stærð kóðaorða",
+      "code_word_size_mismatch_detail": "Ósamræmi í stærð kóðaorða: bjóst við %d, fékk %d",
+      "empty_code_word": "tómt kóðaorð",
+      "invalid_k_parameter": "ógild k breyta: verður að vera 1-8",
+      "message_bits_exceed_k": "skilaboðabitar fara yfir hámark k-bita",
+      "message_bits_exceed_k_detail": "skilaboðabitar fara yfir k-bita hámarkið: %d fer yfir hámark %d fyrir k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kodewoordgrootte-wanverhouding",
+      "code_word_size_mismatch_detail": "kodewoordgrootte-wanverhouding: %d verwag, %d gekry",
+      "empty_code_word": "leë kodewoord",
+      "invalid_k_parameter": "ongeldige k-parameter: moet 1-8 wees",
+      "message_bits_exceed_k": "boodskapbitte oorskry k-bit maksimum",
+      "message_bits_exceed_k_detail": "boodskapbitte oorskry k-bit maksimum: %d oorskry maksimum %d vir k=%d"
+    }
+  }
+}

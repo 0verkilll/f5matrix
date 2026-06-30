@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "mì-cho-chòrdadh meud facal còd",
+      "code_word_size_mismatch_detail": "Co-fhreagarrachd meud facal còd: bha dùil ri %d, fhuaireadh %d",
+      "empty_code_word": "facal còd falamh",
+      "invalid_k_parameter": "paramadair k neo-dhligheach: feumaidh e a bhith 1-8",
+      "message_bits_exceed_k": "Tha na bìdean teachdaireachd nas àirde na an ìre as àirde de k-bìdean",
+      "message_bits_exceed_k_detail": "Tha bìdean teachdaireachd a’ dol thairis air an ìre as àirde de k-bìdean: tha %d a’ dol thairis air an ìre as àirde de %d airson k=%d"
+    }
+  }
+}

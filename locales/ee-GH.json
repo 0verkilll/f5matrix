@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "code nya ƒe lolome ƒe masɔmasɔ",
+      "code_word_size_mismatch_detail": "kɔda nya ƒe lolome masɔmasɔ: wokpɔ mɔ na %d, xɔ %d",
+      "empty_code_word": "kɔdanya ƒuƒlu",
+      "invalid_k_parameter": "k parameter si mesɔ o: ele be wòanye 1-8",
+      "message_bits_exceed_k": "gbedasi bits wu k-bit ƒe agbɔsɔsɔme",
+      "message_bits_exceed_k_detail": "gbedasi ƒe bits wu k-bit ƒe gãtɔ: %d wu %d si sɔ gbɔ wu na k=%d"
+    }
+  }
+}

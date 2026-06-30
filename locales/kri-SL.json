@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kod wɔd saiz mismatch",
+      "code_word_size_mismatch_detail": "kod wɔd saiz mismatch: ɛkspɛkt %d, gɛt %d",
+      "empty_code_word": "ɛmti kɔd wɔd",
+      "invalid_k_parameter": "invalid k paramita: fɔ bi 1-8",
+      "message_bits_exceed_k": "mɛsej bit dɛn pas k-bit maksimam",
+      "message_bits_exceed_k_detail": "mɛsej bit dɛn pas k-bit maksimam: %d pas maksimal %d fɔ k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kod so\u0026#39;zi hajmining mos kelmasligi",
+      "code_word_size_mismatch_detail": "kod so\u0026#39;zi hajmi mos kelmasligi: kutilgan %d, olindi %d",
+      "empty_code_word": "bo\u0026#39;sh kod so\u0026#39;zi",
+      "invalid_k_parameter": "k parametri noto\u0026#39;g\u0026#39;ri: 1-8 bo\u0026#39;lishi kerak",
+      "message_bits_exceed_k": "Xabar bitlari k-bit maksimal miqdoridan oshib ketdi",
+      "message_bits_exceed_k_detail": "xabar bitlari k-bit maksimalidan oshib ketdi: k=%d uchun %d maksimal %d dan oshib ketdi"
+    }
+  }
+}

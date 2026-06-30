@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Àìbáramu iwọn ọ̀rọ̀ kódì",
+      "code_word_size_mismatch_detail": "Àìbáramu iwọn ọ̀rọ̀ kódì: a retí %d, a gbà %d",
+      "empty_code_word": "ọ̀rọ̀ kódù òfo",
+      "invalid_k_parameter": "Àmì k tí kò tọ́: gbọ́dọ̀ jẹ́ 1-8",
+      "message_bits_exceed_k": "awọn bits ifiranṣẹ kọja o pọju k-bit",
+      "message_bits_exceed_k_detail": "Àwọn biti ifiranṣẹ kọja iye k-bit ti o pọju: %d kọja iye %d ti o pọju fun k=%d"
+    }
+  }
+}

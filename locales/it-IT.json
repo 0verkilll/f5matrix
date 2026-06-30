@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "dimensione della parola in codice non corrispondente",
+      "code_word_size_mismatch_detail": "dimensione della parola in codice non corrispondente: previsto %d, ottenuto %d",
+      "empty_code_word": "parola in codice vuota",
+      "invalid_k_parameter": "parametro k non valido: deve essere 1-8",
+      "message_bits_exceed_k": "i bit del messaggio superano il massimo di k bit",
+      "message_bits_exceed_k_detail": "i bit del messaggio superano il massimo di k bit: %d supera il massimo di %d per k=%d"
+    }
+  }
+}

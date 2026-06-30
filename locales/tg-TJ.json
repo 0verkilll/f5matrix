@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "номувофиқатии андозаи калимаи рамзӣ",
+      "code_word_size_mismatch_detail": "номувофиқатии андозаи калимаи рамз: интизор меравад %d, гирифта шуд %d",
+      "empty_code_word": "калимаи рамзии холӣ",
+      "invalid_k_parameter": "параметри k нодуруст: бояд аз 1 то 8 бошад",
+      "message_bits_exceed_k": "Битҳои паём аз ҳадди k-бит зиёданд",
+      "message_bits_exceed_k_detail": "Битҳои паём аз ҳадди k-бит зиёданд: %d аз ҳадди %d барои k=%d зиёд аст"
+    }
+  }
+}

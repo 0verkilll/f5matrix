@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "discrepancia de tamaño de palabra de código",
+      "code_word_size_mismatch_detail": "Non coincidencia de tamaño da palabra de código: esperábase %d, obtívose %d",
+      "empty_code_word": "palabra de código baleira",
+      "invalid_k_parameter": "parámetro k non válido: debe ser 1-8",
+      "message_bits_exceed_k": "Os bits da mensaxe superan o máximo de k bits",
+      "message_bits_exceed_k_detail": "Os bits da mensaxe superan o máximo de k bits: %d supera o máximo %d para k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "khoutu lentšu bogolo go se swane",
+      "code_word_size_mismatch_detail": "khoutu lentšu bogolo go se swane: letetšwe % d, got % d",
+      "empty_code_word": "lentšu la khoutu le le se nago selo",
+      "invalid_k_parameter": "paramethara ya k e sa šomego: e swanetše go ba 1-8",
+      "message_bits_exceed_k": "molaetsa dikotwana tse feta k-bit palo e kahodimodimo",
+      "message_bits_exceed_k_detail": "dibit tša molaetša di feta palomoka ya k-bit: % d e feta palomoka ya %d bakeng sa k =% d"
+    }
+  }
+}

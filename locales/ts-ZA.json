@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ku nga fambisani ka sayizi ya rito ra khodi",
+      "code_word_size_mismatch_detail": "ku nga fambisani ka sayizi ya rito ra khodi: ku languteriwile %d, ku kume %d",
+      "empty_code_word": "rito ra khodi leri nga riki na nchumu",
+      "invalid_k_parameter": "parameter ya k leyi nga tirhiki: yi fanele ku va 1-8",
+      "message_bits_exceed_k": "swiphemu swa marungula swi tlula k-bit maximum",
+      "message_bits_exceed_k_detail": "tibit ta marungula ti tlula k-bit maximum: %d yi tlula maximum %d eka k=%d"
+    }
+  }
+}

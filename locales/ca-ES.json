@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "discrepància de mida de la paraula de codi",
+      "code_word_size_mismatch_detail": "Discrepància de la mida de la paraula de codi: s\u0026#39;esperava %d, s\u0026#39;ha obtingut %d",
+      "empty_code_word": "paraula de codi buida",
+      "invalid_k_parameter": "paràmetre k no vàlid: ha de ser 1-8",
+      "message_bits_exceed_k": "Els bits del missatge superen el màxim de k bits",
+      "message_bits_exceed_k_detail": "els bits del missatge superen el màxim de k bits: %d supera el màxim %d per a k=%d"
+    }
+  }
+}

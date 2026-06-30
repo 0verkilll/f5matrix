@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "misagordo de la grandeco de kodvorto",
+      "code_word_size_mismatch_detail": "miskongruo de la grandeco de kodvorto: atendita %d, ricevita %d",
+      "empty_code_word": "malplena kodvorto",
+      "invalid_k_parameter": "malvalida k-parametro: devas esti 1-8",
+      "message_bits_exceed_k": "mesaĝbitoj superas la maksimumon de k-bitoj",
+      "message_bits_exceed_k_detail": "mesaĝbitoj superas la maksimumon de k-bitoj: %d superas la maksimumon de %d por k=%d"
+    }
+  }
+}

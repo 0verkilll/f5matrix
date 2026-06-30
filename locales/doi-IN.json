@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड शब्द आकार बेमेल",
+      "code_word_size_mismatch_detail": "कोड शब्द आकार बेमेल: उम्मीद कीती गेई % डी, % डी मिली",
+      "empty_code_word": "खाली कोड शब्द",
+      "invalid_k_parameter": "अमान्य k पैरामीटर: 1-8 होना चाहिदा ऐ",
+      "message_bits_exceed_k": "संदेश बिट्स के-बिट अधिकतम शा मते न",
+      "message_bits_exceed_k_detail": "संदेश बिट्स k-बिट मती थमां मती ऐ: %d k=%d आस्तै मती थमां मती %d थमां मती ऐ"
+    }
+  }
+}

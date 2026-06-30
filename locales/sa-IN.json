@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड शब्द आकार विसंगति",
+      "code_word_size_mismatch_detail": "कोडशब्दस्य आकारस्य असङ्गतिः: अपेक्षितः %d, %d प्राप्तवान्",
+      "empty_code_word": "रिक्त कोड शब्द",
+      "invalid_k_parameter": "अमान्य k पैरामीटर: 1-8 भवितुमर्हति",
+      "message_bits_exceed_k": "सन्देशबिट्स् k-बिट् अधिकतमं अतिक्रमयन्ति",
+      "message_bits_exceed_k_detail": "सन्देशबिट् k-बिट् अधिकतमं अतिक्रमयति: %d k=%d कृते अधिकतमं %d अतिक्रमति"
+    }
+  }
+}

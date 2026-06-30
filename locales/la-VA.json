@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "discrepantia magnitudinis verbi codicis",
+      "code_word_size_mismatch_detail": "Discrepantia magnitudinis verbi codicis: expectatum %d, acceptum %d",
+      "empty_code_word": "verbum codificatum vacuum",
+      "invalid_k_parameter": "Parametrus k invalidus: debet esse 1-8",
+      "message_bits_exceed_k": "Biti nuntii maximum k-bit excedunt",
+      "message_bits_exceed_k_detail": "Biti nuntii maximum k-bit excedunt: %d maximum %d excedit pro k=%d"
+    }
+  }
+}

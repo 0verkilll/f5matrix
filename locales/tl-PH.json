@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "hindi pagkakatugma ng laki ng code word",
+      "code_word_size_mismatch_detail": "hindi pagtutugma ng laki ng code word: inaasahan %d, nakuha %d",
+      "empty_code_word": "walang laman na code word",
+      "invalid_k_parameter": "hindi wastong k parameter: dapat 1-8",
+      "message_bits_exceed_k": "Lumalagpas ang mga bit ng mensahe sa maximum na k-bit",
+      "message_bits_exceed_k_detail": "Lumalagpas ang mga bit ng mensahe sa maximum na k-bit: lumalagpas ang %d sa maximum na %d para sa k=%d"
+    }
+  }
+}

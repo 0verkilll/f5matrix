@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "कोड शब्द के आकार के बेमेल बा",
+      "code_word_size_mismatch_detail": "कोड शब्द आकार बेमेल: %d के उम्मीद कइल गइल, %d मिलल",
+      "empty_code_word": "खाली कोड शब्द बा",
+      "invalid_k_parameter": "अमान्य k पैरामीटर: 1-8 होखे के चाहीं",
+      "message_bits_exceed_k": "संदेश बिट के-बिट अधिकतम से अधिक हो जाला",
+      "message_bits_exceed_k_detail": "संदेश बिट k-बिट अधिकतम से अधिका होला: %d k=%d खातिर अधिकतम %d से अधिका होला"
+    }
+  }
+}

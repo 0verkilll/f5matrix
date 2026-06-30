@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "కోడ్ వర్డ్ సైజు సరిపోలలేదు",
+      "code_word_size_mismatch_detail": "కోడ్ వర్డ్ సైజు సరిపోలలేదు: ఊహించబడింది %d, వచ్చింది %d",
+      "empty_code_word": "ఖాళీ కోడ్ పదం",
+      "invalid_k_parameter": "చెల్లని k పరామితి: 1-8 ఉండాలి",
+      "message_bits_exceed_k": "మెసేజ్ బిట్స్ గరిష్టంగా k-bitని మించిపోయాయి",
+      "message_bits_exceed_k_detail": "మెసేజ్ బిట్స్ k-bit గరిష్టాన్ని మించిపోయాయి: k=%d కి %d గరిష్టాన్ని మించిపోయింది %d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ketidakpadanan saiz perkataan kod",
+      "code_word_size_mismatch_detail": "ketidakpadanan saiz perkataan kod: dijangka %d, mendapat %d",
+      "empty_code_word": "perkataan kod kosong",
+      "invalid_k_parameter": "parameter k tidak sah: mestilah 1-8",
+      "message_bits_exceed_k": "bit mesej melebihi maksimum k-bit",
+      "message_bits_exceed_k_detail": "bit mesej melebihi maksimum k-bit: %d melebihi maksimum %d untuk k=%d"
+    }
+  }
+}

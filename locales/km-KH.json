@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ទំហំពាក្យកូដមិនត្រូវគ្នា",
+      "code_word_size_mismatch_detail": "ទំហំពាក្យកូដមិនត្រូវគ្នា៖ រំពឹងទុក %d ទទួលបាន %d",
+      "empty_code_word": "ពាក្យកូដទទេ",
+      "invalid_k_parameter": "ប៉ារ៉ាម៉ែត្រ k មិនត្រឹមត្រូវ៖ ត្រូវតែជា 1-8",
+      "message_bits_exceed_k": "ប៊ីតសារលើសពីអតិបរមា k-bit",
+      "message_bits_exceed_k_detail": "ប៊ីតសារលើសពីអតិបរមា k-bit៖ %d លើសពីអតិបរមា %d សម្រាប់ k=%d"
+    }
+  }
+}

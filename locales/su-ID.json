@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ukuran kecap kode teu cocog",
+      "code_word_size_mismatch_detail": "ukuran kecap kode teu cocog: diperkirakeun %d, meunang %d",
+      "empty_code_word": "kecap kode kosong",
+      "invalid_k_parameter": "parameter k teu valid: kedah 1-8",
+      "message_bits_exceed_k": "Bit pesen ngaleuwihan maksimum k-bit",
+      "message_bits_exceed_k_detail": "Bit pesen ngaleuwihan maksimum k-bit: %d ngaleuwihan maksimum %d pikeun k=%d"
+    }
+  }
+}

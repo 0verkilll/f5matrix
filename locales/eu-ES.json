@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kode-hitzaren tamainaren desadostasuna",
+      "code_word_size_mismatch_detail": "Kode-hitzaren tamainaren desadostasuna: %d espero zen, %d lortu da",
+      "empty_code_word": "kode-hitz hutsa",
+      "invalid_k_parameter": "k parametro baliogabea: 1-8 izan behar du",
+      "message_bits_exceed_k": "Mezu bitek k-bit gehienezko muga gainditzen dute",
+      "message_bits_exceed_k_detail": "Mezu bitak k biteko gehienezko balioa gainditzen du: %d-k %d gehienezko balioa gainditzen du k=%d-rako"
+    }
+  }
+}

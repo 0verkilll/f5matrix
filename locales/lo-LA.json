@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ຂະໜາດຂອງລະຫັດຄຳບໍ່ກົງກັນ",
+      "code_word_size_mismatch_detail": "ຂະໜາດຂອງລະຫັດຄຳບໍ່ກົງກັນ: ຄາດຫວັງ %d, ໄດ້ຮັບ %d",
+      "empty_code_word": "ລະຫັດຄຳສັບຫວ່າງເປົ່າ",
+      "invalid_k_parameter": "ພາລາມິເຕີ k ບໍ່ຖືກຕ້ອງ: ຕ້ອງເປັນ 1-8",
+      "message_bits_exceed_k": "ບິດຂໍ້ຄວາມເກີນ k-bit ສູງສຸດ",
+      "message_bits_exceed_k_detail": "ບິດຂໍ້ຄວາມເກີນ k-bit ສູງສຸດ: %d ເກີນ %d ສູງສຸດ ສຳລັບ k=%d"
+    }
+  }
+}

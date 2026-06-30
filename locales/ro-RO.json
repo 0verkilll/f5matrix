@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "nepotrivire a dimensiunii cuvântului de cod",
+      "code_word_size_mismatch_detail": "nepotrivire de dimensiune a cuvântului de cod: așteptat %d, primit %d",
+      "empty_code_word": "cuvânt de cod gol",
+      "invalid_k_parameter": "Parametru k invalid: trebuie să fie 1-8",
+      "message_bits_exceed_k": "biții mesajului depășesc limita maximă de k biți",
+      "message_bits_exceed_k_detail": "Biții mesajului depășesc maximul de k biți: %d depășește maximul %d pentru k=%d"
+    }
+  }
+}

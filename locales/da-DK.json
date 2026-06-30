@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Uoverensstemmelse i kodeordstørrelse",
+      "code_word_size_mismatch_detail": "Uoverensstemmelse i kodeordstørrelse: forventet %d, fik %d",
+      "empty_code_word": "tomt kodeord",
+      "invalid_k_parameter": "ugyldig k-parameter: skal være 1-8",
+      "message_bits_exceed_k": "beskedbits overstiger maksimum k-bit",
+      "message_bits_exceed_k_detail": "Meddelelsesbits overstiger k-bit maksimum: %d overstiger maksimum %d for k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "কোড ওয়ার্ডের আকারের অমিল",
+      "code_word_size_mismatch_detail": "কোড শব্দের আকার অমিল: প্রত্যাশিত %d, %d পেয়েছি",
+      "empty_code_word": "খালি কোড ওয়ার্ড",
+      "invalid_k_parameter": "অবৈধ k প্যারামিটার: ১-৮ হতে হবে",
+      "message_bits_exceed_k": "বার্তা বিট সর্বোচ্চ k-বিট অতিক্রম করে",
+      "message_bits_exceed_k_detail": "বার্তা বিট সর্বোচ্চ k-বিট অতিক্রম করেছে: k=%d এর জন্য %d সর্বোচ্চ %d অতিক্রম করেছে"
+    }
+  }
+}

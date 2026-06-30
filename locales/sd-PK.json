@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ڪوڊ ورڊ سائيز ۾ بي ترتيبي",
+      "code_word_size_mismatch_detail": "ڪوڊ ورڊ سائيز ۾ بي ترتيبي: %d جي توقع هئي، %d ملي ويو",
+      "empty_code_word": "خالي ڪوڊ ورڊ",
+      "invalid_k_parameter": "غلط ڪي پيرا ميٽر: 1-8 هجڻ گهرجي",
+      "message_bits_exceed_k": "پيغام بِٽ وڌ ۾ وڌ ڪي-بِٽ کان وڌيڪ آهن",
+      "message_bits_exceed_k_detail": "پيغام بِٽ وڌ ۾ وڌ k-bit کان وڌيڪ آهن: %d وڌ ۾ وڌ %d کان وڌيڪ آهي k=%d لاءِ"
+    }
+  }
+}

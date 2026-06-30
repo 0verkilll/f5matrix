@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "nesúlad veľkosti kódového slova",
+      "code_word_size_mismatch_detail": "Nezhoda veľkosti kódového slova: očakávalo sa %d, našlo sa %d",
+      "empty_code_word": "prázdne kódové slovo",
+      "invalid_k_parameter": "neplatný parameter k: musí byť 1-8",
+      "message_bits_exceed_k": "bity správy prekračujú maximum k-bitov",
+      "message_bits_exceed_k_detail": "bity správy presahujú maximum k-bitov: %d presahuje maximum %d pre k=%d"
+    }
+  }
+}

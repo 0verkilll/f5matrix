@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Isbarbardhigga cabbirka erayga koodhka",
+      "code_word_size_mismatch_detail": "Isbarbardhigga cabbirka erayga koodhka: la filayay %d, helay %d",
+      "empty_code_word": "eray kood oo madhan",
+      "invalid_k_parameter": "Halbeegga k ee aan ansax ahayn: waa inuu ahaadaa 1-8",
+      "message_bits_exceed_k": "Qaybaha fariimaha ayaa dhaafa ugu badnaan k-bit",
+      "message_bits_exceed_k_detail": "Qaybaha fariimaha ayaa dhaafa ugu badnaan k-bit: %d ayaa dhaafa ugu badnaan %d k=%d"
+    }
+  }
+}

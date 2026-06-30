@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "የኮድ ቃል መጠን አለመዛመድ",
+      "code_word_size_mismatch_detail": "የኮድ ቃል መጠን አለመዛመድ፡ የሚጠበቀው %d፣ %d አግኝቷል",
+      "empty_code_word": "ባዶ የኮድ ቃል",
+      "invalid_k_parameter": "ልክ ያልሆነ k መለኪያ፡ 1-8 መሆን አለበት",
+      "message_bits_exceed_k": "የመልእክት ቢት ከፍተኛውን የኪ-ቢት መጠን ያልፋል",
+      "message_bits_exceed_k_detail": "የመልእክት ቢት ከፍተኛውን የ k-ቢት መጠን ያልፋል፡ %d ለ k=%d ከፍተኛውን %d ይበልጣል"
+    }
+  }
+}

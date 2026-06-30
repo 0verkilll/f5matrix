@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Codewoordgrootte komt niet overeen",
+      "code_word_size_mismatch_detail": "Codewoordgrootte komt niet overeen: verwacht %d, ontvangen %d",
+      "empty_code_word": "leeg codewoord",
+      "invalid_k_parameter": "Ongeldige parameter k: moet tussen 1 en 8 liggen.",
+      "message_bits_exceed_k": "Het aantal berichtbits overschrijdt het maximum van k bits",
+      "message_bits_exceed_k_detail": "berichtbits overschrijden het maximum van k bits: %d overschrijdt het maximum %d voor k=%d"
+    }
+  }
+}

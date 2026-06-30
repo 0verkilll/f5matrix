@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "koodisanan koko ei täsmää",
+      "code_word_size_mismatch_detail": "Koodisanan koko ei täsmää: odotettu %d, saatu %d",
+      "empty_code_word": "tyhjä koodisana",
+      "invalid_k_parameter": "virheellinen k-parametri: arvon on oltava 1–8",
+      "message_bits_exceed_k": "viestibitit ylittävät k-bitin enimmäismäärän",
+      "message_bits_exceed_k_detail": "viestibitit ylittävät k-bitin maksimin: %d ylittää maksimin %d, kun k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "Nha okwu koodu adabaghị",
+      "code_word_size_mismatch_detail": "Nha koodu adabaghị na nha okwu: a tụrụ anya ya %d, enwetara %d",
+      "empty_code_word": "okwu koodu efu",
+      "invalid_k_parameter": "Paramita k na-adịghị mma: ga-abụrịrị 1-8",
+      "message_bits_exceed_k": "Bits ozi gafere oke k-bit",
+      "message_bits_exceed_k_detail": "Bits ozi gafere oke k-bit: %d gafere oke %d maka k=%d"
+    }
+  }
+}

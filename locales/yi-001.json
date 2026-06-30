@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "קאָד וואָרט גרייס מיספּאַש",
+      "code_word_size_mismatch_detail": "קאָד וואָרט גרייס נישט פּאַסיק: ערוואַרטעט %d, באַקומען %d",
+      "empty_code_word": "ליידיק קאָד וואָרט",
+      "invalid_k_parameter": "אומגילטיקער k פּאַראַמעטער: מוז זיין 1-8",
+      "message_bits_exceed_k": "מעסעדזש ביטס זענען גרעסער ווי די k-ביט מאקסימום",
+      "message_bits_exceed_k_detail": "מעסעדזש ביטס זענען גרעסער ווי k-ביט מאקסימום: %d איז גרעסער ווי %d פאר k=%d"
+    }
+  }
+}

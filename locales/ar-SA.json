@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "عدم تطابق حجم الكلمات المشفرة",
+      "code_word_size_mismatch_detail": "عدم تطابق في حجم كلمة الترميز: المتوقع %d، تم الحصول على %d",
+      "empty_code_word": "كلمة مرور فارغة",
+      "invalid_k_parameter": "قيمة k غير صالحة: يجب أن تكون بين 1 و8",
+      "message_bits_exceed_k": "تتجاوز بتات الرسالة الحد الأقصى البالغ k بت",
+      "message_bits_exceed_k_detail": "تجاوزت بتات الرسالة الحد الأقصى البالغ k بت: %d يتجاوز الحد الأقصى %d لـ k=%d"
+    }
+  }
+}

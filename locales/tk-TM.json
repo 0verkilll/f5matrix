@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kod sözüniň ölçeginiň gabat gelmezligi",
+      "code_word_size_mismatch_detail": "kod sözüniň ölçegi gabat gelmezligi: garaşylýan %d, alnan %d",
+      "empty_code_word": "boş kod sözi",
+      "invalid_k_parameter": "k parametri nädogry: 1-8 bolmaly",
+      "message_bits_exceed_k": "habar bitleri k-bit maksimumundan geçýär",
+      "message_bits_exceed_k_detail": "habar bitleri k-bit maksimumundan geçýär: k=%d üçin %d maksimum %d-den geçýär"
+    }
+  }
+}

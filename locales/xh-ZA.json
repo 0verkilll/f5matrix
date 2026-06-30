@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ukungangqinelani kobungakanani begama lekhowudi",
+      "code_word_size_mismatch_detail": "Ukungalingani kobungakanani bekhowudi yegama: kulindeleke %d, ndifumene %d",
+      "empty_code_word": "igama lekhowudi elingenanto",
+      "invalid_k_parameter": "ipharamitha ye-k engasebenziyo: kufuneka ibe yi-1-8",
+      "message_bits_exceed_k": "iibhithi zemiyalezo zidlula ubuninzi be-k-bit",
+      "message_bits_exceed_k_detail": "Iibits zemiyalezo zidlula ubuninzi be-k-bit: %d idlula ubuninzi %d kwi-k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kodo žodžio dydžio neatitikimas",
+      "code_word_size_mismatch_detail": "Kodo žodžio dydžio neatitikimas: tikėtasi %d, gauta %d",
+      "empty_code_word": "tuščias kodinis žodis",
+      "invalid_k_parameter": "neteisingas k parametras: turi būti 1–8",
+      "message_bits_exceed_k": "Pranešimo bitai viršija k bitų maksimalų skaičių",
+      "message_bits_exceed_k_detail": "Pranešimo bitai viršija k bitų maksimumą: %d viršija maksimumą %d, kai k=%d"
+    }
+  }
+}

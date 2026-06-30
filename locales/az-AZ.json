@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kod sözü ölçüsü uyğunsuzluğu",
+      "code_word_size_mismatch_detail": "kod sözü ölçüsü uyğunsuzluğu: gözlənilir %d, alındı %d",
+      "empty_code_word": "boş kod sözü",
+      "invalid_k_parameter": "yanlış k parametri: 1-8 olmalıdır",
+      "message_bits_exceed_k": "mesaj bitləri k-bit maksimumunu aşır",
+      "message_bits_exceed_k_detail": "mesaj bitləri k-bit maksimumunu aşır: k=%d üçün %d maksimum %d-ni aşır"
+    }
+  }
+}

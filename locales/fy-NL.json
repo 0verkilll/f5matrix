@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "net-ien oerienkomst tusken koadewurdgrutte",
+      "code_word_size_mismatch_detail": "koadewurdgrutte komt net oerien: %d ferwachte, %d krigen",
+      "empty_code_word": "leech koadewurd",
+      "invalid_k_parameter": "ûnjildige k-parameter: moat 1-8 wêze",
+      "message_bits_exceed_k": "berjochtbits binne heger as it maksimum fan k-bits",
+      "message_bits_exceed_k_detail": "berjochtbits binne heger as it maksimum fan k-bit: %d is heger as it maksimum fan %d foar k=%d"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ingano y\u0026#39;amagambo idahuye",
+      "code_word_size_mismatch_detail": "Ingano y\u0026#39;amagambo ya kode ntihuye: byari byitezwe %d, byabonetse %d",
+      "empty_code_word": "ijambo ry\u0026#39;ikode ririmo ubusa",
+      "invalid_k_parameter": "parametero k itemewe: igomba kuba 1-8",
+      "message_bits_exceed_k": "utubuto tw\u0026#39;ubutumwa turenze urugero ntarengwa rwa k-bit",
+      "message_bits_exceed_k_detail": "Uduce tw\u0026#39;ubutumwa turenze k-bit ntarengwa: %d irenze ntarengwa %d kuri k=%d"
+    }
+  }
+}

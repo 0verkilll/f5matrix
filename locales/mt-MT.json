@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "nuqqas ta\u0026#39; qbil fid-daqs tal-kelma tal-kodiċi",
+      "code_word_size_mismatch_detail": "nuqqas ta\u0026#39; qbil fid-daqs tal-kelma tal-kodiċi: mistenni %d, irċieva %d",
+      "empty_code_word": "kelma kodiċi vojta",
+      "invalid_k_parameter": "Parametru k invalidu: irid ikun 1-8",
+      "message_bits_exceed_k": "il-bits tal-messaġġ jaqbżu l-massimu ta\u0026#39; k-bits",
+      "message_bits_exceed_k_detail": "Il-bits tal-messaġġ jaqbżu l-massimu tal-k-bit: %d jaqbeż il-massimu ta\u0026#39; %d għal k=%d"
+    }
+  }
+}

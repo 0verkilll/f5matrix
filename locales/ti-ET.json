@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "ኮድ ቃል ዓቐን ዘይምስምማዕ",
+      "code_word_size_mismatch_detail": "ኮድ ቃል ዓቐን ዘይምስምማዕ: ትጽቢት %d, got %d",
+      "empty_code_word": "ባዶ ናይ ኮድ ቃል",
+      "invalid_k_parameter": "ዘይሕጋዊ k መለክዒ: ካብ 1-8 ክኸውን ኣለዎ።",
+      "message_bits_exceed_k": "መልእኽቲ ቢት ካብ k-bit maximum ይሓልፍ",
+      "message_bits_exceed_k_detail": "መልእኽቲ ቢት ካብ k-bit ዝለዓለ ንላዕሊ ይሓልፍ: %d ካብ ዝለዓለ %d ን k=%d ይሓልፍ"
+    }
+  }
+}

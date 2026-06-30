@@ -1,0 +1,12 @@
+{
+  "f5matrix": {
+    "error": {
+      "code_word_size_mismatch": "kusawirirana kwehukuru hweshoko rekodhi",
+      "code_word_size_mismatch_detail": "kusawirirana kwehukuru hwekodhi yeshoko: inotarisirwa %d, yakawana %d",
+      "empty_code_word": "shoko rekodhi risina chinhu",
+      "invalid_k_parameter": "parameter ye k isiriyo: inofanira kuva 1-8",
+      "message_bits_exceed_k": "mabhiti emeseji anodarika huwandu hwe k-bit",
+      "message_bits_exceed_k_detail": "mabhiti emeseji anodarika huwandu hwakanyanya hwe k-bit: %d inodarika huwandu hwakanyanya hwe %d ye k=%d"
+    }
+  }
+}
